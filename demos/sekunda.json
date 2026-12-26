@@ -1,0 +1,134 @@
+{
+  "slug": "sekunda",
+  "name": "Секунда",
+  "tagline": "Онлайн-запись на автомойку «Секунда» с 6 утра — без звонков и очередей",
+  "description": "3 бокса для мойки и аренда тёплого бокса. Выбирайте удобное окно онлайн в пару кликов.",
+  "phone": "+7‒911‒459‒17‒93",
+  "address": "ул. Мусоргского, 10 к3",
+  "city": "Калининград",
+  "currency": "RUB",
+  "timezone": "Europe/Kaliningrad",
+  "businessType": "detailing",
+  "isPreview": true,
+  "branding": {
+    "accentColor": "#2563EB",
+    "logoUrl": "/app-icon.webp",
+    "coverUrl": "/hero-kupets-full.webp",
+    "theme": "luxury-dark"
+  },
+  "resources": [
+    {
+      "id": "10000099-0000-4000-8000-000000000001",
+      "name": "Бокс 1 (Мойка)",
+      "type": "wash_bay",
+      "description": "Экспресс, кузов и комплексная мойка",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "10000099-0000-4000-8000-000000000002",
+      "name": "Бокс 2 (Мойка)",
+      "type": "wash_bay",
+      "description": "Кузов, комплекс, уборка салона и химчистка",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "10000099-0000-4000-8000-000000000003",
+      "name": "Бокс 3 (Тёплый бокс / аренда)",
+      "type": "detailing_bay",
+      "description": "Аренда тёплого бокса или длительные работы",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "20000099-0000-4000-8000-000000000001",
+      "category": "Мойка",
+      "name": "Комплексная мойка",
+      "description": "Кузов, пороги, коврики, пылесос салона, влажная уборка и стёкла.",
+      "duration_minutes": 60,
+      "buffer_minutes": 10,
+      "price": 1200,
+      "is_active": true,
+      "image_url": "/service-wash.webp",
+      "sort_order": 1
+    },
+    {
+      "id": "20000099-0000-4000-8000-000000000002",
+      "category": "Мойка",
+      "name": "Мойка кузова (пена + сушка)",
+      "description": "Бесконтактная мойка с активной пеной, арками, порогами и сушкой.",
+      "duration_minutes": 30,
+      "buffer_minutes": 10,
+      "price": 600,
+      "is_active": true,
+      "image_url": "/service-wash.webp",
+      "sort_order": 2
+    },
+    {
+      "id": "20000099-0000-4000-8000-000000000003",
+      "category": "Аренда бокса",
+      "name": "Аренда тёплого бокса (1 час)",
+      "description": "Самостоятельный уход за авто, мелкий ремонт или сушка в тёплом боксе.",
+      "duration_minutes": 60,
+      "buffer_minutes": 15,
+      "price": 500,
+      "is_active": true,
+      "image_url": "/service-polish.webp",
+      "sort_order": 3
+    },
+    {
+      "id": "20000099-0000-4000-8000-000000000004",
+      "category": "Интерьер",
+      "name": "Химчистка салона",
+      "description": "Глубокая чистка сидений, ковров, дверных карт и пластика.",
+      "duration_minutes": 240,
+      "buffer_minutes": 30,
+      "price": 6500,
+      "is_active": true,
+      "image_url": "/service-interior.webp",
+      "sort_order": 4
+    }
+  ],
+  "serviceResources": [
+    {
+      "serviceId": "20000099-0000-4000-8000-000000000001",
+      "resourceId": "10000099-0000-4000-8000-000000000001"
+    },
+    {
+      "serviceId": "20000099-0000-4000-8000-000000000001",
+      "resourceId": "10000099-0000-4000-8000-000000000002"
+    },
+    {
+      "serviceId": "20000099-0000-4000-8000-000000000002",
+      "resourceId": "10000099-0000-4000-8000-000000000001"
+    },
+    {
+      "serviceId": "20000099-0000-4000-8000-000000000002",
+      "resourceId": "10000099-0000-4000-8000-000000000002"
+    },
+    {
+      "serviceId": "20000099-0000-4000-8000-000000000003",
+      "resourceId": "10000099-0000-4000-8000-000000000003"
+    },
+    {
+      "serviceId": "20000099-0000-4000-8000-000000000004",
+      "resourceId": "10000099-0000-4000-8000-000000000002"
+    },
+    {
+      "serviceId": "20000099-0000-4000-8000-000000000004",
+      "resourceId": "10000099-0000-4000-8000-000000000003"
+    }
+  ],
+  "workingHours": [
+    { "day_of_week": 0, "open_time": "06:00", "close_time": "22:00", "is_closed": false },
+    { "day_of_week": 1, "open_time": "06:00", "close_time": "22:00", "is_closed": false },
+    { "day_of_week": 2, "open_time": "06:00", "close_time": "22:00", "is_closed": false },
+    { "day_of_week": 3, "open_time": "06:00", "close_time": "22:00", "is_closed": false },
+    { "day_of_week": 4, "open_time": "06:00", "close_time": "22:00", "is_closed": false },
+    { "day_of_week": 5, "open_time": "06:00", "close_time": "22:00", "is_closed": false },
+    { "day_of_week": 6, "open_time": "06:00", "close_time": "22:00", "is_closed": false }
+  ]
+}

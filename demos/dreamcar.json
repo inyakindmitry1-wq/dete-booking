@@ -1,0 +1,177 @@
+{
+  "slug": "dreamcar",
+  "name": "DreamCar",
+  "tagline": "Онлайн-запись в «DreamCar» без звонков и ожидания",
+  "description": "Детейлинг, Автомойки. Удобное бронирование времени и боксов онлайн.",
+  "phone": "+7 (8332) 44‒56‒77",
+  "address": "Октябрьский проспект, 77а",
+  "city": "Киров",
+  "currency": "RUB",
+  "timezone": "Europe/Moscow",
+  "businessType": "detailing",
+  "isPreview": true,
+  "branding": {
+    "accentColor": "#2563EB",
+    "logoUrl": "/app-icon.webp",
+    "coverUrl": "/hero-kupets-full.webp",
+    "theme": "luxury-dark"
+  },
+  "resources": [
+    {
+      "id": "10000033-0000-4000-8000-000000000001",
+      "name": "Бокс 1 (Мойка и уход)",
+      "type": "wash_bay",
+      "description": "Предварительная онлайн-запись без накладок",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "10000033-0000-4000-8000-000000000002",
+      "name": "Бокс 2 (Полировка)",
+      "type": "detailing_bay",
+      "description": "Предварительная онлайн-запись без накладок",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "10000033-0000-4000-8000-000000000003",
+      "name": "Бокс 3",
+      "type": "detailing_bay",
+      "description": "Предварительная онлайн-запись без накладок",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "services": [
+    {
+      "id": "20000033-0000-4000-8000-000000000001",
+      "category": "Мойка и уход",
+      "name": "Комплексная детейлинг-мойка",
+      "description": "Бережная 3-фазная мойка кузова, уборка салона и сушка.",
+      "duration_minutes": 90,
+      "buffer_minutes": 15,
+      "price": 1550,
+      "is_active": true,
+      "image_url": "/service-wash.webp",
+      "sort_order": 1
+    },
+    {
+      "id": "20000033-0000-4000-8000-000000000002",
+      "category": "Интерьер",
+      "name": "Химчистка салона",
+      "description": "Глубокая деликатная чистка сидений, ковров, пластика и потолка.",
+      "duration_minutes": 360,
+      "buffer_minutes": 30,
+      "price": 8500,
+      "is_active": true,
+      "image_url": "/service-interior.webp",
+      "sort_order": 2
+    },
+    {
+      "id": "20000033-0000-4000-8000-000000000003",
+      "category": "Кузов",
+      "name": "Полировка кузова",
+      "description": "Удаление мелких царапин и голограмм, возвращение глубины и блеска ЛКП.",
+      "duration_minutes": 480,
+      "buffer_minutes": 30,
+      "price": 14000,
+      "is_active": true,
+      "image_url": "/service-polish.webp",
+      "sort_order": 3
+    },
+    {
+      "id": "20000033-0000-4000-8000-000000000004",
+      "category": "Защита",
+      "name": "Керамическое покрытие",
+      "description": "Нанесение защитного керамического состава для блеска и гидрофоба.",
+      "duration_minutes": 1440,
+      "buffer_minutes": 60,
+      "price": 22000,
+      "is_active": true,
+      "image_url": "/service-ceramic.webp",
+      "sort_order": 4
+    }
+  ],
+  "serviceResources": [
+    {
+      "serviceId": "20000033-0000-4000-8000-000000000001",
+      "resourceId": "10000033-0000-4000-8000-000000000001"
+    },
+    {
+      "serviceId": "20000033-0000-4000-8000-000000000001",
+      "resourceId": "10000033-0000-4000-8000-000000000002"
+    },
+    {
+      "serviceId": "20000033-0000-4000-8000-000000000001",
+      "resourceId": "10000033-0000-4000-8000-000000000003"
+    },
+    {
+      "serviceId": "20000033-0000-4000-8000-000000000002",
+      "resourceId": "10000033-0000-4000-8000-000000000002"
+    },
+    {
+      "serviceId": "20000033-0000-4000-8000-000000000002",
+      "resourceId": "10000033-0000-4000-8000-000000000003"
+    },
+    {
+      "serviceId": "20000033-0000-4000-8000-000000000003",
+      "resourceId": "10000033-0000-4000-8000-000000000002"
+    },
+    {
+      "serviceId": "20000033-0000-4000-8000-000000000003",
+      "resourceId": "10000033-0000-4000-8000-000000000003"
+    },
+    {
+      "serviceId": "20000033-0000-4000-8000-000000000004",
+      "resourceId": "10000033-0000-4000-8000-000000000002"
+    },
+    {
+      "serviceId": "20000033-0000-4000-8000-000000000004",
+      "resourceId": "10000033-0000-4000-8000-000000000003"
+    }
+  ],
+  "workingHours": [
+    {
+      "day_of_week": 0,
+      "open_time": "07:00",
+      "close_time": "21:00",
+      "is_closed": false
+    },
+    {
+      "day_of_week": 1,
+      "open_time": "07:00",
+      "close_time": "21:00",
+      "is_closed": false
+    },
+    {
+      "day_of_week": 2,
+      "open_time": "07:00",
+      "close_time": "21:00",
+      "is_closed": false
+    },
+    {
+      "day_of_week": 3,
+      "open_time": "07:00",
+      "close_time": "21:00",
+      "is_closed": false
+    },
+    {
+      "day_of_week": 4,
+      "open_time": "07:00",
+      "close_time": "21:00",
+      "is_closed": false
+    },
+    {
+      "day_of_week": 5,
+      "open_time": "07:00",
+      "close_time": "21:00",
+      "is_closed": false
+    },
+    {
+      "day_of_week": 6,
+      "open_time": "07:00",
+      "close_time": "21:00",
+      "is_closed": false
+    }
+  ]
+}

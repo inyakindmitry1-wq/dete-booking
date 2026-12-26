@@ -1,0 +1,938 @@
+[
+  {
+    "slug": "artdeteyl43",
+    "baseId": "70000001118157031",
+    "name": "АртДетейл43",
+    "city": "Киров"
+  },
+  {
+    "slug": "blackout",
+    "baseId": "70000001116905429",
+    "name": "Blackout",
+    "city": "Киров"
+  },
+  {
+    "slug": "tuman43",
+    "baseId": "70000001038746546",
+    "name": "Tuman43",
+    "city": "Киров"
+  },
+  {
+    "slug": "starlayn",
+    "baseId": "70000001020404959",
+    "name": "СтарЛайн",
+    "city": "Киров"
+  },
+  {
+    "slug": "servicecar",
+    "baseId": "8163303606156918",
+    "name": "ServiceCar",
+    "city": "Киров"
+  },
+  {
+    "slug": "chas-pik",
+    "baseId": "70000001025007629",
+    "name": "Час пик",
+    "city": "Киров"
+  },
+  {
+    "slug": "servicecar-kir",
+    "baseId": "70000001078570629",
+    "name": "ServiceCar",
+    "city": "Киров"
+  },
+  {
+    "slug": "avtospasatel-pro",
+    "baseId": "70000001114531061",
+    "name": "АвтоСпасатель Про",
+    "city": "Киров"
+  },
+  {
+    "slug": "shumanet",
+    "baseId": "70000001047209959",
+    "name": "ShumaNet",
+    "city": "Киров"
+  },
+  {
+    "slug": "dimaster",
+    "baseId": "70000001093016437",
+    "name": "Димастер",
+    "city": "Киров"
+  },
+  {
+    "slug": "carlab",
+    "baseId": "70000001031503748",
+    "name": "CarLab",
+    "city": "Киров"
+  },
+  {
+    "slug": "zz8",
+    "baseId": "70000001006822321",
+    "name": "Zz8",
+    "city": "Киров"
+  },
+  {
+    "slug": "letech",
+    "baseId": "70000001036099068",
+    "name": "LeTech",
+    "city": "Киров"
+  },
+  {
+    "slug": "moy-avto",
+    "baseId": "70000001066457392",
+    "name": "Мой Авто",
+    "city": "Киров"
+  },
+  {
+    "slug": "forward",
+    "baseId": "70000001116498622",
+    "name": "Forward",
+    "city": "Киров"
+  },
+  {
+    "slug": "vid",
+    "baseId": "70000001034116145",
+    "name": "VID",
+    "city": "Киров"
+  },
+  {
+    "slug": "lider",
+    "baseId": "8163302605726458",
+    "name": "Лидер",
+    "city": "Киров"
+  },
+  {
+    "slug": "estetik-drayv",
+    "baseId": "70000001120070584",
+    "name": "Эстетик драйв",
+    "city": "Киров"
+  },
+  {
+    "slug": "vbunkere43",
+    "baseId": "70000001097585202",
+    "name": "Вбункере43",
+    "city": "Киров"
+  },
+  {
+    "slug": "eto-deteyling",
+    "baseId": "70000001103208043",
+    "name": "Это Детейлинг",
+    "city": "Киров"
+  },
+  {
+    "slug": "avtosfera",
+    "baseId": "70000001099742461",
+    "name": "Автосфера",
+    "city": "Киров"
+  },
+  {
+    "slug": "druzhba-works",
+    "baseId": "70000001116829212",
+    "name": "Druzhba works",
+    "city": "Киров"
+  },
+  {
+    "slug": "gelias",
+    "baseId": "70000001076114844",
+    "name": "Gelias",
+    "city": "Киров"
+  },
+  {
+    "slug": "avtomasterskaya-po-remontu-vmyatin-b",
+    "baseId": "70000001099140960",
+    "name": "Автомастерская по ремонту вмятин без покраски",
+    "city": "Киров"
+  },
+  {
+    "slug": "losk",
+    "baseId": "70000001113802554",
+    "name": "Лоск",
+    "city": "Киров"
+  },
+  {
+    "slug": "ivory-styling",
+    "baseId": "70000001059792803",
+    "name": "Ivory Styling",
+    "city": "Киров"
+  },
+  {
+    "slug": "elegma",
+    "baseId": "70000001094571408",
+    "name": "Элегма",
+    "city": "Киров"
+  },
+  {
+    "slug": "ts-tsentr",
+    "baseId": "70000001102670571",
+    "name": "ТС Центр",
+    "city": "Киров"
+  },
+  {
+    "slug": "agregat",
+    "baseId": "70000001098494632",
+    "name": "Агрегат",
+    "city": "Киров"
+  },
+  {
+    "slug": "plenka",
+    "baseId": "70000001113656291",
+    "name": "Plenka",
+    "city": "Киров"
+  },
+  {
+    "slug": "level43",
+    "baseId": "70000001092851581",
+    "name": "Level43",
+    "city": "Киров"
+  },
+  {
+    "slug": "turborestayl",
+    "baseId": "70000001119421369",
+    "name": "ТурбоРестайл",
+    "city": "Киров"
+  },
+  {
+    "slug": "agat",
+    "baseId": "70000001028625282",
+    "name": "Агат",
+    "city": "Киров"
+  },
+  {
+    "slug": "avtomig43",
+    "baseId": "70000001043696514",
+    "name": "АвтоМиг43",
+    "city": "Киров"
+  },
+  {
+    "slug": "clean-fast",
+    "baseId": "70000001035395417",
+    "name": "Clean&fast",
+    "city": "Киров"
+  },
+  {
+    "slug": "pro-detail",
+    "baseId": "70000001059786500",
+    "name": "Pro detail",
+    "city": "Киров"
+  },
+  {
+    "slug": "kuzov-master",
+    "baseId": "70000001044846158",
+    "name": "Кузов Мастер",
+    "city": "Киров"
+  },
+  {
+    "slug": "megaton",
+    "baseId": "70000001007148387",
+    "name": "Megaton",
+    "city": "Киров"
+  },
+  {
+    "slug": "green-service",
+    "baseId": "70000001036487993",
+    "name": "Green Service",
+    "city": "Киров"
+  },
+  {
+    "slug": "grom-avto",
+    "baseId": "70000001118824035",
+    "name": "Гром Авто",
+    "city": "Киров"
+  },
+  {
+    "slug": "phantom",
+    "baseId": "70000001116234958",
+    "name": "Phantom",
+    "city": "Киров"
+  },
+  {
+    "slug": "performance",
+    "baseId": "70000001112436153",
+    "name": "Performance",
+    "city": "Киров"
+  },
+  {
+    "slug": "profi-avto",
+    "baseId": "70000001021770176",
+    "name": "Профи-Авто",
+    "city": "Киров"
+  },
+  {
+    "slug": "po-krasote",
+    "baseId": "70000001088193399",
+    "name": "Po-Krasote",
+    "city": "Киров"
+  },
+  {
+    "slug": "geometriya",
+    "baseId": "70000001079719761",
+    "name": "Геометрия",
+    "city": "Киров"
+  },
+  {
+    "slug": "mars-restore",
+    "baseId": "70000001102235658",
+    "name": "Mars Restore",
+    "city": "Киров"
+  },
+  {
+    "slug": "autocolor43",
+    "baseId": "70000001046548333",
+    "name": "AutoColor43",
+    "city": "Киров"
+  },
+  {
+    "slug": "glass-gloss",
+    "baseId": "70000001119093525",
+    "name": "Glass&Gloss",
+    "city": "Киров"
+  },
+  {
+    "slug": "ke-detail",
+    "baseId": "70000001077474149",
+    "name": "КЕ-Detail",
+    "city": "Киров"
+  },
+  {
+    "slug": "avtolife",
+    "baseId": "70000001099017851",
+    "name": "AvtoLife",
+    "city": "Киров"
+  },
+  {
+    "slug": "dreamcar",
+    "baseId": "70000001029794207",
+    "name": "DreamCar",
+    "city": "Киров"
+  },
+  {
+    "slug": "blast-off",
+    "baseId": "70000001118639037",
+    "name": "Бласт Офф",
+    "city": "Киров"
+  },
+  {
+    "slug": "tonirovkin-dom",
+    "baseId": "8163302605598081",
+    "name": "Тонировкин Дом",
+    "city": "Киров"
+  },
+  {
+    "slug": "404",
+    "baseId": "70000001100265395",
+    "name": "404",
+    "city": "Киров"
+  },
+  {
+    "slug": "car-style",
+    "baseId": "70000001017901432",
+    "name": "Car style",
+    "city": "Киров"
+  },
+  {
+    "slug": "fresh-skin",
+    "baseId": "70000001065631593",
+    "name": "Fresh Skin",
+    "city": "Киров"
+  },
+  {
+    "slug": "garage-car",
+    "baseId": "70000001075596037",
+    "name": "Garage car",
+    "city": "Киров"
+  },
+  {
+    "slug": "autofaktura",
+    "baseId": "70000001082991204",
+    "name": "AutoFaktura",
+    "city": "Киров"
+  },
+  {
+    "slug": "pervyy-spasskiy",
+    "baseId": "70000001117463156",
+    "name": "Первый Спасский",
+    "city": "Киров"
+  },
+  {
+    "slug": "vinyl-jam",
+    "baseId": "70000001034763872",
+    "name": "Vinyl jam",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "rovnye-ruki",
+    "baseId": "70000001030648561",
+    "name": "Ровные руки",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "miart-detailing",
+    "baseId": "70000001112858572",
+    "name": "MIART DETAILING",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "keramik-pro",
+    "baseId": "70000001102802638",
+    "name": "Керамик Про",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "iq-detailing",
+    "baseId": "70000001043128838",
+    "name": "IQ detailing",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "gq-tuning-detailing-centr",
+    "baseId": "3237491513400965",
+    "name": "Gq tuning & detailing centr",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "ax-auto-detailing",
+    "baseId": "70000001115233548",
+    "name": "AX auto detailing",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "avtoestetika",
+    "baseId": "70000001056420158",
+    "name": "Автоэстетика",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "pride-detailing",
+    "baseId": "70000001057431843",
+    "name": "Pride detailing",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "tuning-atelier-k-23",
+    "baseId": "70000001103445533",
+    "name": "Tuning Atelier K-23",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "bandit-audio",
+    "baseId": "70000001064038005",
+    "name": "Bandit Audio",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "kiberkar",
+    "baseId": "70000001052768524",
+    "name": "Киберкар",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "mir-tonirovaniya",
+    "baseId": "3237490513450219",
+    "name": "Мир тонирования",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "blanco",
+    "baseId": "70000001034760157",
+    "name": "Blanco",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "studiya-akusticheskogo-komforta",
+    "baseId": "70000001097389447",
+    "name": "Студия акустического комфорта",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "incars",
+    "baseId": "70000001115661942",
+    "name": "Incars",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "avant",
+    "baseId": "3237490513373691",
+    "name": "АВАНТ",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "avanti-bro",
+    "baseId": "70000001094450913",
+    "name": "Avanti Bro",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "pf-performance",
+    "baseId": "70000001103965162",
+    "name": "Pf Performance",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "v-skazke",
+    "baseId": "70000001114285384",
+    "name": "В Сказке",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "mir-avtostekla",
+    "baseId": "3237490513394527",
+    "name": "Мир автостекла",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "dim-avto",
+    "baseId": "3237491513611886",
+    "name": "Дим-авто",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "grs",
+    "baseId": "70000001117042358",
+    "name": "ГРС",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "avtoritet",
+    "baseId": "70000001021701569",
+    "name": "Авторитет",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "pro-tuning",
+    "baseId": "70000001023781079",
+    "name": "Pro-Tuning",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "avtomiks-555",
+    "baseId": "70000001109643554",
+    "name": "Автомикс 555",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "mobidrayv",
+    "baseId": "70000001051037304",
+    "name": "Мобидрайв",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "kartel",
+    "baseId": "70000001118957584",
+    "name": "Kartel",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "vmyatin-net",
+    "baseId": "70000001097397326",
+    "name": "Вмятин.Нет",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "lord-servis",
+    "baseId": "70000001095525792",
+    "name": "Лорд Сервис",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "legion",
+    "baseId": "70000001006918705",
+    "name": "Легион",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "dss93-studio",
+    "baseId": "70000001109515098",
+    "name": "Dss93 Studio",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "tor-motors",
+    "baseId": "70000001092744750",
+    "name": "Tor Motors",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "sm-avto",
+    "baseId": "70000001099871562",
+    "name": "См-Авто",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "remolayn",
+    "baseId": "70000001116695124",
+    "name": "РемоЛайн",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "sb-detailing",
+    "baseId": "70000001023751505",
+    "name": "SB DETAILING",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "lobas-avto-kuzov",
+    "baseId": "70000001100737846",
+    "name": "Лобас Авто Кузов",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "proton",
+    "baseId": "70000001035409309",
+    "name": "Протон",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "k-r23",
+    "baseId": "70000001040123053",
+    "name": "К_Р23",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "drayv",
+    "baseId": "70000001092723341",
+    "name": "Драйв",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "deteyling-n1",
+    "baseId": "70000001115156133",
+    "name": "Детейлинг N1",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "audi-tsentr-kuban",
+    "baseId": "3237490513589734",
+    "name": "Ауди центр Кубань",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "kamal-detailing",
+    "baseId": "70000001115920390",
+    "name": "Kamal_Detailing",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "triall",
+    "baseId": "70000001029033060",
+    "name": "Триалл",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "pin-avto",
+    "baseId": "70000001025520966",
+    "name": "Пин-Авто",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "gibrid-servis-on",
+    "baseId": "70000001067337730",
+    "name": "Гибрид сервис On",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "triall-kra",
+    "baseId": "70000001103935425",
+    "name": "Триалл",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "blek-boks",
+    "baseId": "70000001113516624",
+    "name": "Блэк Бокс",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "gibrid-servis-on-kra",
+    "baseId": "70000001040164578",
+    "name": "Гибрид сервис On",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "transfor",
+    "baseId": "3237490513167226",
+    "name": "Трансфор",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "rn-avto",
+    "baseId": "3237490513189929",
+    "name": "РН Авто",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "clean-wheels",
+    "baseId": "70000001037030058",
+    "name": "Clean Wheels",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "rolf-servis",
+    "baseId": "70000001089159202",
+    "name": "Рольф Сервис",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "mgs-tuning",
+    "baseId": "70000001055872404",
+    "name": "MGS-Tuning",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "dinamika",
+    "baseId": "70000001027896306",
+    "name": "Динамика",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "vap-service",
+    "baseId": "70000001034100047",
+    "name": "Vap service",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "chizh-avto",
+    "baseId": "3237490513229661",
+    "name": "Чиж-Авто",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "globus",
+    "baseId": "3237490513227274",
+    "name": "Глобус",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "moskva",
+    "baseId": "70000001047248914",
+    "name": "Москва",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "avm-deteyling",
+    "baseId": "70000001113477036",
+    "name": "Авм Детейлинг",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "shine-premium",
+    "baseId": "70000001091211095",
+    "name": "Shine Premium",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "rd-tuning",
+    "baseId": "70000001080263764",
+    "name": "Rd Tuning",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "blesk",
+    "baseId": "3237490513414984",
+    "name": "Блеск",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "dnk",
+    "baseId": "70000001111710017",
+    "name": "Днк",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "pravsha",
+    "baseId": "70000001103994113",
+    "name": "Правша",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "toyota-tsentr-kuban",
+    "baseId": "3237490513398995",
+    "name": "Тойота Центр Кубань",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "ddd",
+    "baseId": "70000001025561374",
+    "name": "ДДД",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "good-wood",
+    "baseId": "70000001055115447",
+    "name": "Good wood",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "powerauto",
+    "baseId": "3237491513773680",
+    "name": "Powerauto",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "navisistems",
+    "baseId": "70000001101480434",
+    "name": "НавиСистемс",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "444",
+    "baseId": "70000001083764015",
+    "name": "444",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "ham",
+    "baseId": "70000001090097657",
+    "name": "Хам",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "pekinkar",
+    "baseId": "70000001094700971",
+    "name": "ПекинКар",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "miart-detailing-kra",
+    "baseId": "70000001037029818",
+    "name": "MIART DETAILING",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "vasha-moyka",
+    "baseId": "70000001094738980",
+    "name": "Ваша Мойка",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "g-a-s-motors",
+    "baseId": "3237490513294023",
+    "name": "G. a. s. motors",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "as-servis",
+    "baseId": "70000001049186512",
+    "name": "Ас-сервис",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "mobiskar",
+    "baseId": "3237490513232500",
+    "name": "Мобискар",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "detailing-bbs",
+    "baseId": "70000001047072165",
+    "name": "Detailing BBS",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "inter-avto-plyus",
+    "baseId": "70000001027908715",
+    "name": "Интер-Авто Плюс",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "v-dvizhenii",
+    "baseId": "3237490513454416",
+    "name": "В движении",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "avto-dlya-vas",
+    "baseId": "3237490513602342",
+    "name": "Авто для Вас",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "prime-service",
+    "baseId": "70000001038880721",
+    "name": "Prime Service",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "powerauto-kra",
+    "baseId": "70000001027460507",
+    "name": "Powerauto",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "bavariya",
+    "baseId": "70000001067274521",
+    "name": "Бавария",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "li-avto-rus",
+    "baseId": "70000001081266243",
+    "name": "Ли Авто Рус",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "volk-deteyling",
+    "baseId": "70000001090586896",
+    "name": "Волк детейлинг",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "yug-avtokompleks",
+    "baseId": "70000001097387958",
+    "name": "Юг-Автокомплекс",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "insayd",
+    "baseId": "70000001061021952",
+    "name": "Инсайд",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "062-deteyling",
+    "baseId": "70000001066600666",
+    "name": "062 детейлинг",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "motorushka",
+    "baseId": "70000001061888836",
+    "name": "Motorushka",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "perfekt",
+    "baseId": "70000001118473615",
+    "name": "Перфект",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "stage-x",
+    "baseId": "70000001109570442",
+    "name": "Stage-X",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "joker",
+    "baseId": "70000001028123466",
+    "name": "Joker",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "avant-kra",
+    "baseId": "70000001057589428",
+    "name": "АВАНТ",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "tsoy-avto",
+    "baseId": "70000001028117812",
+    "name": "Цой-Авто",
+    "city": "Краснодар"
+  },
+  {
+    "slug": "sekunda",
+    "baseId": "sekunda-kld",
+    "name": "Секунда",
+    "city": "Калининград"
+  }
+]
